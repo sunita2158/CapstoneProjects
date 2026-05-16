@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="My Suite">
+	<test name="MyTest">
+		<classes>
+
+			<class name="com.blazedemo.test.FlightBookingTest">
+			</class>
+		</classes>
+		<groups>
+			<run>
+				<include name="smoke" />
+				<include name="functional" />
+				<include name="Datadriven" />
+				<include name="Negative"/>
+			</run>
+		</groups>
+
+	</test>
+</suite>
