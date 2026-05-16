@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+	<test thread-count="5" name="HomePage">
+		<classes>
+			<class name="com.CRM.Testcases.HomePageTestCase" />
+		</classes>
+	</test> <!--
+	Test -->
+	<test thread-count="5" name="LoginPage">
+		<classes>
+			<class name="com.CRM.Testcases.LoginPageTestCase" />
+		</classes>
+	</test> <!--
+	Test -->
+</suite> <!--
+Suite -->
